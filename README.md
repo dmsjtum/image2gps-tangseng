@@ -148,7 +148,7 @@ FP="--from-package f:42=$OLD/model.pt:0"
 mk ensemble f:42,dinov2s:42 0.7 $FP
 ```
 
-For the submitted package, place the checkpoint from [weights link] alongside the source in `submission/`.
+For the submitted package, download `model.pt` from the [v1.0 release](https://github.com/dmsjtum/image2gps-tangseng/releases/tag/v1.0) and place it alongside the source in `submission/`.
 
 ### 4. Test the package (inference)
 
@@ -176,4 +176,4 @@ Here `E` is `/content/final/ensemble`, as defined in the script. The archived ou
 
 - Team repository [CIS5190_Tangseng_project](https://github.com/xkaiyue/CIS5190_Tangseng_project)
 - Hugging Face dataset [dataset link]
-- Checkpoint [weights link]
+- Checkpoint [`model.pt`, v1.0 release](https://github.com/dmsjtum/image2gps-tangseng/releases/download/v1.0/model.pt)
