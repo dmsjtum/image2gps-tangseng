@@ -1,0 +1,27 @@
+{
+ "members": [
+  [
+   "f",
+   42
+  ],
+  [
+   "dinov2s",
+   42
+  ]
+ ],
+ "fit": "all",
+ "n_nodes": 1375,
+ "T": 0.7,
+ "decoder": "mean",
+ "model_pt_bytes": 206389963,
+ "torch": "2.14.1+cu130",
+ "preprocess_from": "/content/old_pkg/preprocess.py",
+ "archs": [
+  "convnext_tiny",
+  "dinov2_vits14"
+ ],
+ "weights_from": [
+  "/content/old_pkg/model.pt:0",
+  "/content/r2_weights/dinov2s_s42_all.pt"
+ ]
+}

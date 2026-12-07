@@ -1,0 +1,5 @@
+dinov2s equivalence gate: 8 val images (val224 rows 0-7), fp32, eval, CPU, torch 2.14.1+cu130
+max |ours - hub| = 0.000e+00
+max |submission model.py backbone - hub| = 0.000e+00
+max |hub feature| = 9.386
+threshold 0.0001: PASS

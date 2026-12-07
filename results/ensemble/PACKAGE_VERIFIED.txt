@@ -1,0 +1,1 @@
+package verified 20:54:20 UTC: sha256 of model.py, preprocess.py and model.pt (206389963 bytes, rebuilt from 25 parts of 8 MiB) match the VM

@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "n": 1989,
+  "strict_checkpoint_load": true,
+  "zero_labels_ignored": true,
+  "filenames_ignored": true,
+  "row_order_preserved": true,
+  "batching_consistent": true,
+  "missing_row_raises": true,
+  "init_and_preprocess_seconds": 41.70468831062317,
+  "inference_seconds": 602.6068818569183,
+  "total_seconds": 644.3115701675415,
+  "cpu_threads": 8,
+  "torch_version": "2.14.1+cu130",
+  "under_420_seconds_for_this_input": false,
+  "target_torch_version_verified": false,
+  "note": "Runtime measured on local i9-12900K CPU, not the leaderboard CPU; hidden dataset size and hardware are unknown.",
+  "evaluation_note": "Full-data model; training-data error intentionally not reported as validation performance."
+}
+test_submission exit 0; wall 649.5 s; taskset -c 0,1

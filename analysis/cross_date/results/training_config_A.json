@@ -1,0 +1,11 @@
+{
+  "kind": "full",
+  "epochs_run": 5,
+  "selected_epoch": 5,
+  "n_fitted": 1192,
+  "seed": 42,
+  "device": "cuda",
+  "validation_used_in_fit": true,
+  "initialization": "ImageNet ResNet18",
+  "elapsed_seconds": 155.1125521659851
+}

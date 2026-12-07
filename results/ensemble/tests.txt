@@ -1,0 +1,7 @@
+T1 t1 (f:42 = members.0.* of submission_walkgeo/model.pt, T 1, mean) vs submission_walkgeo: same keys in the same order True; 186/186 tensors torch.equal (same dtype); max |lat/lon diff| on val rows 0-31 0.000e+00 deg -> PASS
+T2 ensemble members.0.* vs submission_walkgeo members.0.*: same keys True; 182/182 tensors torch.equal (same dtype) -> PASS
+T3 ensemble (T 0.7) vs midpoint of f07 and d07 (T 0.7 each) on val rows 0-31: max |lat/lon diff| 1.421e-14 deg (<= 1e-9) -> PASS
+ensemble: T 0.7, decoder_mean 1.0, nodes_xy equal to submission_walkgeo True; preprocess.py byte-identical True
+T4 test_submission.py --all-images, ensemble, taskset -c 0,1: passed True (n 1989); init+preprocess 41.7 s, inference 602.6 s, total 644.3 s; x 120/1,989 = 38.9 s (<= 120 s) -> PASS
+T4 note: the 120/1,989 scaling also scales the init+preprocess time; counting all 41.7 s of it as fixed gives 41.7 + 602.6 x 120/1,989 = 78.1 s (<= 120 s). test_submission reports under_420_seconds_for_this_input false (644.3 s for 1,989 images on 2 cores; the f-only package took 313.2 s on 12-05). Not a criterion in the task book.
+T5 dinov2s seed 42, final-epoch (16/16) training loss: full-data refit (--fit all; 1,989 photos, 1,375 nodes, iso scale 60.70 m; results/ensemble_1206/retrain_dinov2s_s42.json) 0.09706; 12-05 train-set run (1,303 photos, 1,172 nodes, iso scale 58.54 m; results/round2/runs/dinov2s_s42.json) 0.10197. No threshold.

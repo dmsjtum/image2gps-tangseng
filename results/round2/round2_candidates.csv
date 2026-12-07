@@ -1,0 +1,6 @@
+candidate,n_models,members,T,decoder,clean_m,shift_avg_m,score_m,cpu_est_s,feasible,chosen
+e(42),1,e42,1.4,gm,31.624,42.558,37.091,181.7,True,False
+f(42),1,f42,1.0,mean,31.499,35.025,33.262,181.7,True,True
+ens3(e)（CPU 约束减为 1 个成员）,1,e42,1.4,gm,31.624,42.558,37.091,181.7,True,False
+ens3(f)（CPU 约束减为 1 个成员）,1,f42,1.0,mean,31.499,35.025,33.262,181.7,True,False
+ens6(e+f)（CPU 约束减为 1 个成员）,1,e42,1.4,gm,31.624,42.558,37.091,181.7,True,False

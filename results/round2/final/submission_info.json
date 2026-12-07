@@ -1,0 +1,15 @@
+{
+ "members": [
+  [
+   "f",
+   42
+  ]
+ ],
+ "fit": "all",
+ "n_nodes": 1375,
+ "T": 1.0,
+ "decoder": "mean",
+ "model_pt_bytes": 115592651,
+ "torch": "2.14.1+cu130",
+ "preprocess_from": "/content/repo/project_a/submission/preprocess.py"
+}

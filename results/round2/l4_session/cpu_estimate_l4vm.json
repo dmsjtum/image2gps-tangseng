@@ -1,0 +1,13 @@
+{
+ "mode": "estimate",
+ "threads": 2,
+ "batch": 32,
+ "torch": "2.14.1+cu130",
+ "n_images": 1989,
+ "prep_s": 34.26027198400004,
+ "member_load_s": 0.10254623500009075,
+ "member_forward_subset_s": 23.516170786999965,
+ "member_forward_s": 146.16769904794666,
+ "decode_s": 0.1715873289999763,
+ "torch_threads_seen": 2
+}

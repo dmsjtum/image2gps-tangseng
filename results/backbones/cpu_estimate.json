@@ -1,0 +1,19 @@
+{
+ "torch": "2.14.1+cu130",
+ "threads": 8,
+ "sec_per_image": {
+  "convnext_tiny": 0.03603910393124998,
+  "efficientnet_v2_s": 0.034184716200000055,
+  "dinov2_vits14": 0.03803447535624986
+ },
+ "ratio": {
+  "convnext_tiny": 1.0,
+  "efficientnet_v2_s": 0.9485451210222249,
+  "dinov2_vits14": 1.0553668434377932
+ },
+ "estimate_s": {
+  "convnext_tiny": 313.2,
+  "efficientnet_v2_s": 299.09107218429403,
+  "dinov2_vits14": 328.3815884706429
+ }
+}

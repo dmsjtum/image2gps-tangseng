@@ -1,0 +1,173 @@
+{
+ "main (converged geometric median, T = 1)": {
+  "caliber": "gm",
+  "C1": {
+   "gap_b_minus_d_m": 3.4737057834079152,
+   "verdict": "pass"
+  },
+  "C2": {
+   "gap_d_minus_e_m": 4.128934750964383,
+   "verdict": "pass"
+  },
+  "C3": {
+   "shift_reduction": 0.1693551991351242,
+   "clean_worse_m": 0.7556810318458602,
+   "verdict": "pass"
+  }
+ },
+ "gm50 (round-1 decoder)": {
+  "caliber": "gm50",
+  "C1": {
+   "gap_b_minus_d_m": 3.487321395419606,
+   "verdict": "pass"
+  },
+  "C2": {
+   "gap_d_minus_e_m": 4.1112575541570635,
+   "verdict": "pass"
+  },
+  "C3": {
+   "shift_reduction": 0.16944230505088653,
+   "clean_worse_m": 0.7406414918898889,
+   "verdict": "pass"
+  }
+ },
+ "calibrated (buffer T and decoder)": {
+  "caliber": "cal",
+  "C1": {
+   "gap_b_minus_d_m": 5.292224338063285,
+   "verdict": "pass"
+  },
+  "C2": {
+   "gap_d_minus_e_m": 3.040592522535672,
+   "verdict": "pass"
+  },
+  "C3": {
+   "shift_reduction": 0.20558099366626004,
+   "clean_worse_m": -0.15968585173104088,
+   "verdict": "pass"
+  }
+ },
+ "note": "a not rerun in round 2: C1 uses b alone (round 1: b < a). Point estimates decide; CIs from 15 dataset cells are approximate.",
+ "bootstrap": [
+  {
+   "comparison": "d[gm] - b[direct] [clean]",
+   "label": "C1 main",
+   "diff_mean_m": -3.4737057834079113,
+   "ci95_15cells": [
+    -10.349423291234563,
+    2.2912063468561263
+   ],
+   "ci95_25blocks": [
+    -9.614059150656558,
+    1.8633444926165632
+   ],
+   "n_cells": 15,
+   "n_blocks25": 25
+  },
+  {
+   "comparison": "e[gm] - d[gm] [clean]",
+   "label": "C2 main",
+   "diff_mean_m": -4.128934750964387,
+   "ci95_15cells": [
+    -7.359669077625386,
+    -2.308753835510617
+   ],
+   "ci95_25blocks": [
+    -7.581543528947206,
+    -1.1651657109425655
+   ],
+   "n_cells": 15,
+   "n_blocks25": 25
+  },
+  {
+   "comparison": "f[gm] - e[gm] [clean]",
+   "label": "C3 clean main",
+   "diff_mean_m": 0.7556810318458583,
+   "ci95_15cells": [
+    -1.478739794642756,
+    2.7881483464864267
+   ],
+   "ci95_25blocks": [
+    -1.1048906170313053,
+    2.5111823500561714
+   ],
+   "n_cells": 15,
+   "n_blocks25": 25
+  },
+  {
+   "comparison": "f[gm] - e[gm] [shift_avg]",
+   "label": "C3 shift main",
+   "diff_mean_m": -7.297041022993303,
+   "ci95_15cells": [
+    -11.877718676844285,
+    -3.611108813755956
+   ],
+   "ci95_25blocks": [
+    -10.767756610647396,
+    -4.236114403898903
+   ],
+   "n_cells": 15,
+   "n_blocks25": 25
+  },
+  {
+   "comparison": "d[cal] - b[direct] [clean]",
+   "label": "C1 calibrated",
+   "diff_mean_m": -5.292224338063285,
+   "ci95_15cells": [
+    -10.738670511424038,
+    -0.7940019714621099
+   ],
+   "ci95_25blocks": [
+    -10.123234443136768,
+    -1.205013177945695
+   ],
+   "n_cells": 15,
+   "n_blocks25": 25
+  },
+  {
+   "comparison": "e[cal] - d[cal] [clean]",
+   "label": "C2 calibrated",
+   "diff_mean_m": -3.0405925225356745,
+   "ci95_15cells": [
+    -6.1086947812424475,
+    -1.2547639289933998
+   ],
+   "ci95_25blocks": [
+    -6.07892869461929,
+    -0.4751154110843902
+   ],
+   "n_cells": 15,
+   "n_blocks25": 25
+  },
+  {
+   "comparison": "f[cal] - e[cal] [clean]",
+   "label": "C3 clean calibrated",
+   "diff_mean_m": -0.1596858517310422,
+   "ci95_15cells": [
+    -2.2217895594517345,
+    2.228442017130897
+   ],
+   "ci95_25blocks": [
+    -1.8481765817164941,
+    1.7162359472573954
+   ],
+   "n_cells": 15,
+   "n_blocks25": 25
+  },
+  {
+   "comparison": "f[cal] - e[cal] [shift_avg]",
+   "label": "C3 shift calibrated",
+   "diff_mean_m": -8.815659460414393,
+   "ci95_15cells": [
+    -12.442128664143922,
+    -5.652952482080987
+   ],
+   "ci95_25blocks": [
+    -11.65714411506608,
+    -6.2300820351105175
+   ],
+   "n_cells": 15,
+   "n_blocks25": 25
+  }
+ ]
+}

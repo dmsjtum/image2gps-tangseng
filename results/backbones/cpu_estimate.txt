@@ -1,0 +1,4 @@
+CPU estimate: torch 2.14.1+cu130, 8 threads, batch 32, 320 timed images per arm, random weights
+f (convnext_tiny): 36.0 ms/image, ratio 1.000, estimate 39.0 + 274.2 x 1.000 = 313.2 s -> PASS (<= 420 s)
+effv2s (efficientnet_v2_s): 34.2 ms/image, ratio 0.949, estimate 39.0 + 274.2 x 0.949 = 299.1 s -> PASS (<= 420 s)
+dinov2s (dinov2_vits14): 38.0 ms/image, ratio 1.055, estimate 39.0 + 274.2 x 1.055 = 328.4 s -> PASS (<= 420 s)

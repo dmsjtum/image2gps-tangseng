@@ -1,0 +1,116 @@
+{
+ "group": "f",
+ "seed": 42,
+ "arch": "convnext_tiny",
+ "head": "post_es",
+ "aug": "strong",
+ "fit": "all",
+ "nodes": "all",
+ "n_nodes": 1375,
+ "n_fit": 1989,
+ "iso_scale_m": 60.70329803243826,
+ "mu_m": [
+  -11.391253867543076,
+  -5.060176910090937
+ ],
+ "train_seconds": 546.1761374473572,
+ "history": [
+  {
+   "epoch": 1,
+   "loss": 0.6050760940488946,
+   "train_seconds": 41.23550248146057,
+   "val_ema_m": NaN
+  },
+  {
+   "epoch": 2,
+   "loss": 0.3096833820616318,
+   "train_seconds": 30.933200359344482,
+   "val_ema_m": NaN
+  },
+  {
+   "epoch": 3,
+   "loss": 0.22068287865218952,
+   "train_seconds": 32.46408486366272,
+   "val_ema_m": NaN
+  },
+  {
+   "epoch": 4,
+   "loss": 0.1715089787694903,
+   "train_seconds": 33.505226850509644,
+   "val_ema_m": NaN
+  },
+  {
+   "epoch": 5,
+   "loss": 0.14524414181679324,
+   "train_seconds": 34.747586727142334,
+   "val_ema_m": NaN
+  },
+  {
+   "epoch": 6,
+   "loss": 0.12596363543924702,
+   "train_seconds": 33.63466119766235,
+   "val_ema_m": NaN
+  },
+  {
+   "epoch": 7,
+   "loss": 0.11466005947974653,
+   "train_seconds": 34.37832593917847,
+   "val_ema_m": NaN
+  },
+  {
+   "epoch": 8,
+   "loss": 0.10447402207799866,
+   "train_seconds": 33.98324489593506,
+   "val_ema_m": NaN
+  },
+  {
+   "epoch": 9,
+   "loss": 0.09810838024630626,
+   "train_seconds": 33.96911144256592,
+   "val_ema_m": NaN
+  },
+  {
+   "epoch": 10,
+   "loss": 0.0867520917193892,
+   "train_seconds": 33.85388517379761,
+   "val_ema_m": NaN
+  },
+  {
+   "epoch": 11,
+   "loss": 0.08874439245652709,
+   "train_seconds": 33.83506989479065,
+   "val_ema_m": NaN
+  },
+  {
+   "epoch": 12,
+   "loss": 0.08332225481818943,
+   "train_seconds": 33.85212588310242,
+   "val_ema_m": NaN
+  },
+  {
+   "epoch": 13,
+   "loss": 0.08143250098243139,
+   "train_seconds": 33.916221618652344,
+   "val_ema_m": NaN
+  },
+  {
+   "epoch": 14,
+   "loss": 0.08351718556077832,
+   "train_seconds": 33.96987438201904,
+   "val_ema_m": NaN
+  },
+  {
+   "epoch": 15,
+   "loss": 0.08095472746717385,
+   "train_seconds": 33.902371644973755,
+   "val_ema_m": NaN
+  },
+  {
+   "epoch": 16,
+   "loss": 0.08097112576241706,
+   "train_seconds": 33.995644092559814,
+   "val_ema_m": NaN
+  }
+ ],
+ "wall_seconds": 546.3747091293335
+}
